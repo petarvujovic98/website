@@ -1,0 +1,7 @@
+a {
+  @apply text-blue underline underline-offset-4 decoration-blue/40 hover:text-cyan hover:decoration-cyan;
+}
+
+a:focus-visible {
+  @apply outline outline-2 outline-offset-4 rounded-sm outline-orange;
+}
